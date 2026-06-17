@@ -113,6 +113,3 @@ The system's effectiveness is measured against a set of queries with known relev
 * And other techniques you learned in the course.
 
 ---
-
-**Happy Coding!** 🚀  
-Please refer to the docstrings within each `.py` file for implementation-specific signatures and TODO requirements. It is also acceptable to not use the default functions. Creating new ones or deleting existing ones is fine, **as long as the overall architecture of the whole project remains the same.**
